@@ -1,0 +1,29 @@
+<html>
+<head>
+<style> 
+div {
+  width: 600px;
+  height: 300px;
+  background-color: red;
+  transition: height 2s,width 2s;
+  ;
+}
+
+div:hover {
+  height:400px;
+  width: 400px;
+  background-color: blue;
+}
+</style>
+</head>
+<body>
+
+<h1>The transition Property</h1>
+
+<p>Hover over the div element below, to see the transition effect:</p>
+<div></div>
+
+</body>
+</html>
+
+

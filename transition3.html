@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+.square {
+  width: 400px;
+  height: 400px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  transition: all 0.3s ease;
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 768px) {
+  .square {
+    background: yellow;
+    width: 150px;
+    height: 150px;
+  }
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+  .square {
+    background: yellow;
+    width: 220px;
+    height: 220px;
+  }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (max-width: 768px) {
+  .square {
+    background: blue;
+    width: 300px;
+    height: 300px;
+  }
+} 
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+  .square {
+    background: orange;
+    width: 350px;
+    height: 350px;
+  }
+} 
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+  .square {
+    background: pink;
+    width: 400px;
+    height: 400px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="square"></div>
+
+</body>
+</html>
